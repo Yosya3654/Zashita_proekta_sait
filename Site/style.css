@@ -1,0 +1,30 @@
+h1{
+    font-size: 35px;
+    color: darkslateblue;
+    font: normal;
+    font-family: Arial, Helvetica, sans-serif;
+}
+textarea{
+    width: 350px;
+    height: 15px;
+    resize: none
+}
+#h2-1{ 
+    font-size: 20px;
+    color:darkslategrey;
+    font: normal;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    min-height: 100vh;  
+}
+#content1{
+    display: flex;
+    flex-direction:row;
+    flex-wrap: nowrap;
+}
