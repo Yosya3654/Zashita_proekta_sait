@@ -1,17 +1,52 @@
 h1{
+    animation: anim1 5s ease-in-out infinite;
     font-size: 35px;
-    color: darkslateblue;
     font: normal;
     font-family: Arial, Helvetica, sans-serif;
 }
+@keyframes anim1 {
+  0% {
+    color: rgb(131, 112, 255);
+  }
+  50% {
+    color: rgb(111, 98, 196);
+  }
+  100% {
+    color: rgb(131, 112, 255);
+  }
+}
 textarea{
+    background-attachment: fixed;
+    border-color: darkorchid;
+    background-color:rgb(25, 22, 49) ;
+    color: white;
     width: 350px;
     height: 15px;
     resize: none
 }
+
+body{
+    animation: pulse 5s ease-in-out infinite;
+}
+@keyframes pulse {
+  0% {
+    background-color: #2b2b2b;
+  }
+  50% {
+    background-color: #494949;
+  }
+  100% {
+    background-color: #2b2b2b;
+  }
+}
+#b1{
+    border-color:blueviolet;
+    color: whitesmoke;
+    background-color: darkslateblue;
+}
 #h2-1{ 
     font-size: 20px;
-    color:darkslategrey;
+    color: gray;
     font: normal;
     font-family: Arial, Helvetica, sans-serif;
 }
