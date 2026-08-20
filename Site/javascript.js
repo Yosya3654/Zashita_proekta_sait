@@ -1,6 +1,8 @@
 function Check() {
     const password = document.getElementById("txtarea");
     const difftext = document.getElementById("h2-1");
+    const textarea = document.querySelector('textarea');
+
     if (password.value.length <= 4) {
         difftext.textContent = "Сложность пароля: Крайне ненадежный";
     }
